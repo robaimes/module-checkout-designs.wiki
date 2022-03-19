@@ -29,7 +29,7 @@
 
 [requirements]:#requirements
 [support]:#support
-[installation]:#installation
+[installation]:https://github.com/robaimes/module-checkout-designs/wiki/Installation
 [userguide]:#userguide
 [docs]:#documentation
 [creation]:#creation
