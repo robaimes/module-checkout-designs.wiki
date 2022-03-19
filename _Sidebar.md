@@ -1,12 +1,12 @@
 !["Latest Release"][release-badge]
 
-## Usage
+# Usage
 - [Requirements][requirements]
 - [Support][support]
 - [Installation][installation]
 - [User Guide][userguide]
 
-## Documentation
+# Documentation
 
 - [Creation][creation]
     - [Creation#interface][interface]
