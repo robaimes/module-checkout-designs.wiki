@@ -1,4 +1,3 @@
-# Installation
 > Please first review the [requirements][requirements] and ensure your Magento instance is comptible before proceeding.
 
 **Please install this module via Composer.** Installation via `app/code` is not recommended and won't be supported.
