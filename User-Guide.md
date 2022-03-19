@@ -1,5 +1,3 @@
-# User Guide
-
 No content here yet
 
 [Return to homepage][home]
