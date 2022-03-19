@@ -1,4 +1,3 @@
-# `Aimes_CheckoutDesigns`
 ![release][release-badge] ![magento-badge][magento-badge]
 
 ## Requirements
