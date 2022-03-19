@@ -1,15 +1,18 @@
 !["Latest Release"][release-badge]
 
-# Usage
+**This wiki is currently a work in progress and may not contain the latest information, please refer to the [README][readme]**
+
+## Usage
 - [Requirements][requirements]
 - [Support][support]
 - [Installation][installation]
 - [User Guide][userguide]
 
-# Documentation
+
+## Documentation
 
 - [Creation][creation]
-    - [Creation#interface][interface]
+    - [Interface & Declaration][interface]
     - [Options][options]
 - [Customisation][customisation]
     - [Limitations][limitations]
@@ -18,6 +21,8 @@
 - [Case Studies][casestudies]
     - [Clean Checkout][cleancheckoutcasestudy]
 - [Examples][examples]
+
+[readme]:https://github.com/robaimes/module-checkout-designs/blob/master/README.md
 
 [magento-badge]:https://img.shields.io/badge/magento-2.3.x%20%7C%202.4.x-orange.svg?logo=magento&style=for-the-badge
 [release-badge]:https://img.shields.io/github/v/release/robaimes/module-checkout-designs?sort=semver&style=for-the-badge&color=blue
