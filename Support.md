@@ -1,5 +1,3 @@
-# Support
-
 ## Magento Version
 This module currently supports the _Magento Open Source_ and _Adobe Commerce_ release lines `2.3` and `2.4`.
 
