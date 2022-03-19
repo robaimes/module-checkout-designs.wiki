@@ -1,5 +1,3 @@
-# Developer Documentation
-
 No content here yet
 
 [Return to homepage][home]
