@@ -7,6 +7,7 @@
 - [Compatibility][compatibility]
 - [Installation][installation]
 - [User Guide][userguide]
+- [Support][support]
 
 
 ### Documentation
@@ -31,6 +32,7 @@
 [compatibility]:https://github.com/robaimes/module-checkout-designs/wiki/Compatibility
 [installation]:https://github.com/robaimes/module-checkout-designs/wiki/Installation
 [userguide]:https://github.com/robaimes/module-checkout-designs/wiki/User-Guide
+[support]:https://github.com/robaimes/module-checkout-designs/wiki/Support
 [docs]:https://github.com/robaimes/module-checkout-designs/wiki/Developer-Documentation
 [creation]:#creation
 [interface]:#interface
