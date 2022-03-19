@@ -1,4 +1,3 @@
-# Aimes_CheckoutDesigns
 ![Latest Release][release-badge] ![Magento Version][magento-badge]
 
 **This wiki is currently a work in progress and may not contain the latest information**
