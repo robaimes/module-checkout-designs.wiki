@@ -10,7 +10,7 @@
 
 
 ### Documentation
-
+- [Overview][docs]
 - [Creation][creation]
     - [Interface & Declaration][interface]
     - [Options][options]
@@ -28,10 +28,10 @@
 [release-badge]:https://img.shields.io/github/v/release/robaimes/module-checkout-designs?sort=semver&style=for-the-badge&color=blue
 
 [requirements]:https://github.com/robaimes/module-checkout-designs/wiki/Requirements
-[support]:#support
+[support]:https://github.com/robaimes/module-checkout-designs/wiki/Support
 [installation]:https://github.com/robaimes/module-checkout-designs/wiki/Installation
-[userguide]:#userguide
-[docs]:#documentation
+[userguide]:https://github.com/robaimes/module-checkout-designs/wiki/User-Guide
+[docs]:https://github.com/robaimes/module-checkout-designs/wiki/Developer-Documentation
 [creation]:#creation
 [interface]:#interface
 [options]:#options
