@@ -14,7 +14,7 @@
 - [Overview][docs]
 - [Creation][creation]
     - [Interface & Declaration][interface]
-    - [Options][options]
+    - [Add to Avaiable Options][options]
 - [Customisation][customisation]
     - [Limitations][limitations]
     - [Preprocessing][preprocessing]
@@ -34,13 +34,13 @@
 [userguide]:https://github.com/robaimes/module-checkout-designs/wiki/User-Guide
 [support]:https://github.com/robaimes/module-checkout-designs/wiki/Support
 [docs]:https://github.com/robaimes/module-checkout-designs/wiki/Developer-Documentation
-[creation]:#creation
-[interface]:#interface
-[options]:#options
-[customisation]:#customisation
-[limitations]:#limitations
-[preprocessing]:#preprocessing
-[bestpractice]:#bestpractice
-[casestudies]:#casestudies
-[cleancheckoutcasestudy]:#cleancheckoutcasestudy
+[creation]:https://github.com/robaimes/module-checkout-designs/wiki/Design-Creation
+[interface]:https://github.com/robaimes/module-checkout-designs/wiki/Design-Interface
+[options]:https://github.com/robaimes/module-checkout-designs/wiki/Add-to-Available-Options
+[customisation]:https://github.com/robaimes/module-checkout-designs/wiki/Customisation
+[limitations]:https://github.com/robaimes/module-checkout-designs/wiki/Limitations
+[preprocessing]:https://github.com/robaimes/module-checkout-designs/wiki/Preprocessing
+[bestpractice]:https://github.com/robaimes/module-checkout-designs/wiki/Best-Practice
+[casestudies]:https://github.com/robaimes/module-checkout-designs/wiki/Case-Studies
+[cleancheckoutcasestudy]:https://github.com/robaimes/module-checkout-designs/wiki/CleanCheckout-Case-Study
 [examples]:https://github.com/robaimes/module-checkout-designs-example
