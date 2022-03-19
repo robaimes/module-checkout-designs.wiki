@@ -4,7 +4,7 @@
 
 ### Usage
 - [Requirements][requirements]
-- [Support][support]
+- [Compatibility][compatibility]
 - [Installation][installation]
 - [User Guide][userguide]
 
@@ -28,7 +28,7 @@
 [release-badge]:https://img.shields.io/github/v/release/robaimes/module-checkout-designs?sort=semver&style=for-the-badge&color=blue
 
 [requirements]:https://github.com/robaimes/module-checkout-designs/wiki/Requirements
-[support]:https://github.com/robaimes/module-checkout-designs/wiki/Support
+[compatibility]:https://github.com/robaimes/module-checkout-designs/wiki/Compatibility
 [installation]:https://github.com/robaimes/module-checkout-designs/wiki/Installation
 [userguide]:https://github.com/robaimes/module-checkout-designs/wiki/User-Guide
 [docs]:https://github.com/robaimes/module-checkout-designs/wiki/Developer-Documentation
