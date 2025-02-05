@@ -1,7 +1,5 @@
 ![Latest Release][release-badge] ![Magento Version][magento-badge]
 
-**This wiki is currently a work in progress and may not contain the latest information**
-
 Please see the sidebar for available topics and information.
 
 If the sidebar link does not work, the page is not ready yet; please refer to the [README][readme].
