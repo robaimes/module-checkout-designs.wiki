@@ -1,7 +1,5 @@
 !["Latest Release"][release-badge]
 
-**This wiki is currently a work in progress and may not contain the latest information, please refer to the [README][readme]**
-
 ### Usage
 - [Requirements][requirements]
 - [Compatibility][compatibility]
